@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zhiyuanv/copyreg",
+  "title": "Software Copyright & Source Code · CopyReg",
+  "description": "Software copyright documents for China: 60-page source code PDF, manual layout, form checks.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/copyreg.html",
+  "icons": [
+    {
+      "src": "https://www.zhiyuanv.com/assets/icons/copyreg.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gifts1912/software-copyright-ruanzhu-copyreg",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "software-copyright-ruanzhu-copyreg-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

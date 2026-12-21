@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="crBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0B3B3C"/>
+    </linearGradient>
+    <linearGradient id="crCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6EEEE"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#crBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+  <rect x="74" y="38" width="128" height="164" rx="10" fill="#9FC9C6"/>
+  <path d="M66 50 h84 l34 34 v116 a10 10 0 0 1 -10 10 h-108 a10 10 0 0 1 -10 -10 v-140 a10 10 0 0 1 10 -10 z" fill="url(#crCard)"/>
+  <path d="M150 50 l34 34 h-24 a10 10 0 0 1 -10 -10 z" fill="#B9D6D4"/>
+  <rect x="72" y="70" width="58" height="8" rx="4" fill="#0F766E"/>
+  <rect x="72" y="98" width="40" height="7" rx="3.5" fill="#8FA5A8"/>
+  <rect x="84" y="114" width="72" height="7" rx="3.5" fill="#8FA5A8"/>
+  <rect x="84" y="130" width="52" height="7" rx="3.5" fill="#8FA5A8"/>
+  <rect x="72" y="146" width="30" height="7" rx="3.5" fill="#8FA5A8"/>
+  <circle cx="166" cy="176" r="42" fill="#0B3B3C"/>
+  <circle cx="166" cy="176" r="35" fill="#F2B84B"/>
+  <circle cx="166" cy="176" r="25" fill="none" stroke="#0B3B3C" stroke-width="5"/>
+  <path d="M175 167.5 a12 12 0 1 0 0 17" fill="none" stroke="#0B3B3C" stroke-width="6" stroke-linecap="round"/>
+</svg>
