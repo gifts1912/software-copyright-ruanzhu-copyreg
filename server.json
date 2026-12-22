@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/copyreg",
   "title": "Software Copyright & Source Code · CopyReg",
   "description": "Software copyright documents for China: 60-page source code PDF, manual layout, form checks.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/copyreg.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "software-copyright-ruanzhu-copyreg-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },

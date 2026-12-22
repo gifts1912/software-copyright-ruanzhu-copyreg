@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "software-copyright-ruanzhu-copyreg-mcp@0.1.1",
+        "software-copyright-ruanzhu-copyreg-mcp@0.1.2",
         "mcp"
       ]
     }
