@@ -9,3 +9,5 @@ Software copyright and source code PDF for China copyright registration: turn a 
 Results go to `软著材料/` in the repository: source material and manual as Word and PDF, the form text and the checklist. Check them before you submit; registration is not guaranteed, and you submit and sign yourself.
 
 https://zhiyuanv.com/copyreg.html
+
+To open it without a file, click “+” in the right sidebar and pick the **CopyReg** card.
