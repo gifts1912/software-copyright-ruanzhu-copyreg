@@ -4,9 +4,9 @@
   "displayNameShort": "Software Copyright · CopyReg",
   "displayNameZh": "软著申请材料与软著源代码整理 · CopyReg",
   "displayNameMiniZh": "软著申请材料·CopyReg",
-  "description": "Software copyright and source code PDF for China copyright registration: turn a repository into the 60-page source document (Word and PDF, 50 lines per page), lay out the user manual, count form characters, check correction risks. Local.",
-  "descriptionZh": "软著申请材料与软著源代码整理：申请软件著作权登记前，把仓库排成软著材料。源程序鉴别材料每页50行、前后各30页，导出Word和PDF；软著说明书提纲与截图排版，申请表字数检查，软著补正自查。本机处理，不用AI代写。",
-  "githubDescription": "DeepSeek Harness 软著申请材料插件 / software copyright (软件著作权) application documents from your repository: 60-page source code Word & PDF, 50 lines per page, manual outline, form checks. For DeepSeek Harness, VS Code, Cursor & Claude Code. Runs locally.",
+  "description": "Software copyright and 60-page source code document builder: turn a repository into 50-line/page Word & PDF source files, lay out the user manual with screenshots, and check registration form counts locally.",
+  "descriptionZh": "软著申请材料与软著源代码整理：软著登记前生成软著源代码60页源程序鉴别材料（每页50行导Word/PDF），排版软著说明书与操作手册，核查申请表字数与软著补正项；本机处理。",
+  "githubDescription": "Software Copyright & Source Code · CopyReg for DeepSeek Harness, Cursor & Claude Code. 软著申请材料与软著源代码整理：软著登记前生成软著源代码60页源程序鉴别材料（每页50行导Word/PDF），排版软著说明书与操作手册，核查申请表字数与软著补正项；本机处理。",
   "capabilities": [
     "Cut your source code into exact 50-line pages with the software name, version and page number in the header; take the first and last 30 pages, or everything under 60 pages",
     "Leave out dependencies, build output, generated code and files with third-party licence headers, and mask keys and passwords",
