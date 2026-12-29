@@ -1,6 +1,6 @@
 # Software Copyright & Source Code · CopyReg
 
-Software copyright and source code PDF for China copyright registration: turn a repository into the 60-page source document (Word and PDF, 50 lines per page), lay out the user manual, count form characters, check correction risks. Local.
+Software copyright and 60-page source code document builder: turn a repository into 50-line/page Word & PDF source files, lay out the user manual with screenshots, and check registration form counts locally.
 
 ## Documentation
 
